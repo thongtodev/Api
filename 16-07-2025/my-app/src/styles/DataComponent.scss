@@ -1,0 +1,125 @@
+.ag-theme-alpine {
+    --ag-font-size: 13px;
+    --ag-row-height: 34px;
+    --ag-header-height: 38px;
+    --ag-border-color: #d1d5db;
+    --ag-header-background-color: #f3f4f6;
+    --ag-header-foreground-color: #111827;
+
+    border: 1px solid var(--ag-border-color);
+    border-radius: 6px;
+    overflow: hidden;
+
+    /* Header có viền giữa các cột */
+    .ag-header {
+        font-weight: 600;
+        background: var(--ag-header-background-color);
+        color: var(--ag-header-foreground-color);
+
+        .ag-header-row {
+            border-bottom: 2px solid var(--ag-border-color);
+        }
+
+        .ag-header-cell,
+        .ag-header-group-cell {
+            padding: 0 8px;
+            border-right: 1px solid var(--ag-border-color);
+        }
+
+        .ag-header-cell:last-child {
+            border-right: none;
+        }
+    }
+
+    /* Viền ô */
+    .ag-cell {
+        border-right: 1px solid #e5e7eb;
+        display: flex;
+        align-items: center;
+        padding: 0 8px;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+    }
+
+    .ag-row {
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    /* Zebra + hover */
+    .ag-row-odd {
+        background: #fafafa;
+    }
+
+    .ag-row-hover {
+        background: #f1f5f9;
+    }
+
+    /* Pagination */
+    .ag-paging-panel {
+        border-top: 1px solid #d1d5db;
+        font-size: 12px;
+    }
+
+    .ag-cell.align-right {
+        justify-content: flex-end;
+        text-align: right;
+    }
+
+    .ag-cell.align-left {
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+
+}
+
+/* Buttons trong Actions */
+.dc-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dc-btn {
+    border: 1px solid #d1d5db;
+    background: #fff;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.dc-btn:hover {
+    background: #f3f4f6;
+}
+
+.dc-btn-danger {
+    background: #dc2626;
+    border-color: #b91c1c;
+    color: #fff;
+}
+
+.dc-btn-danger:hover {
+    background: #b91c1c;
+}
+
+/* Tràn full chiều ngang màn hình dù ở trong container hẹp */
+.grid-full-bleed {
+    width: 100vw;
+    margin-inline: calc(50% - 50vw);
+    /* phá giới hạn container cha */
+}
+
+/* Chiều cao gợi ý: full màn hình trừ thanh header/topbar nếu có */
+.grid-viewport {
+    height: calc(100vh - 140px);
+    /* chỉnh 140px theo header của bạn */
+    min-height: 360px;
+}
+
+/* Đảm bảo theme lấy hết bề ngang wrapper */
+.grid-full-bleed .ag-theme-alpine {
+    width: 100%;
+    height: 100%;
+}

@@ -1,0 +1,96 @@
+<Grid>
+    <field>
+        <label></label>
+        <name>stt_rec</name>
+        <type>hidden</type>
+    </field>
+	<field>
+		<name>monhoc_id</name>
+		<label></label>
+		<label2></label2>
+		<width>0</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>True</primarykey>
+	</field>
+	<field>
+		<name>stt_dong</name>
+		<label>Stt</label>
+		<width>50</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+		<name>ma_monhoc</name>
+		<label>Mã môn học</label>
+		<width>100</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>False</primarykey>
+		<required>true</required>
+		<suggestUrl>/fields/MH?ma_monhoc=</suggestUrl>
+        <suggestMapping>
+        ma_monhoc:ma_monhoc,
+        ten_monhoc:ten_monhoc,
+        monhoc_id:monhoc_id,
+		so_tinchi:so_tinchi
+        </suggestMapping>
+		<suggestDisplayFields>ma_monhoc,ten_monhoc</suggestDisplayFields>
+	</field>
+	<field>
+		<name>ten_monhoc</name>
+		<label>Tên môn học</label>
+		<label2>Department name</label2>
+		<width>300</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+		<name>so_tinchi</name>
+		<label>Số tín chỉ</label>
+		<width>100</width>
+		<mask>Numeric</mask>
+		<format></format>
+		<default>0</default>
+		<onchange>calculateTotal(),updateMainTotals(t_so_tc)</onchange>
+		<required>true</required>
+	</field>
+	<field>
+		<name>don_gia_nt</name>
+		<label>Đơn giá</label>
+		<width>100</width>
+		<mask>Numeric</mask>
+		<format></format>
+		<default>0</default>
+		<onchange>calculateTotal()</onchange>
+		<required>true</required>
+	</field>
+    <field>
+		<name>tt_nt</name>
+		<label>Thành tiền</label>
+		<width>100</width>
+		<mask>Numeric</mask>
+		<format></format>
+		<default>0</default>
+		<onchange>updateMainTotals(t_tien_nt)</onchange>
+		<required>true</required>
+	</field>
+	<field>
+		<name>don_gia</name>
+		<label>Đơn giá [ma_nt0]</label>
+		<width>0</width>
+		<mask>Numeric</mask>
+		<format></format>
+		<default>0</default>
+		<onchange>calculateTotal()</onchange>
+	</field>
+    <field>
+		<name>tt</name>
+		<label>Thành tiền [ma_nt0]</label>
+		<width>0</width>
+		<mask>Numeric</mask>
+		<format></format>
+		<default>0</default>
+		<onchange>updateMainTotals(t_tien)</onchange>
+	</field>
+</Grid>

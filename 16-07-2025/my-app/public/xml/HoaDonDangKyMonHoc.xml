@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Grid>
+     <field>
+		<name>actions</name>
+		<header></header>
+		<header2></header2>
+		<width>120</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+		<name>stt_rec</name>
+		<header></header>
+		<header2></header2>
+		<width>0</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+		<name>ngay_ct</name>
+		<header>Ngày đăng kí</header>
+		<header2>Voucher date</header2>
+		<width>150</width>
+		<mask>Date</mask>
+		<format></format>
+	</field>
+	<field>
+		<name>so_ct</name>
+		<header>Số phiếu</header>
+		<header2>Voucher no</header2>
+		<width>100</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+		<name>ma_sinhvien</name>
+		<header>Mã sinh viên</header>
+		<header2>Customer code</header2>
+		<width>120</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+		<name>ten_sinhvien</name>
+		<header>Tên sinh viên</header>
+		<header2>Student code</header2>
+		<width>250</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+		<name>nam_hoc</name>
+		<header>Năm học</header>
+		<width>100</width>
+		<mask>Numeric</mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>hoc_ky</name>
+		<header>Học kỳ</header>
+		<width>100</width>
+		<mask>Numeric</mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>t_tien_nt</name>
+		<header>Tổng tiền</header>
+		<width>150</width>
+		<mask>Numeric</mask>
+		<format>m_round_tien</format>	
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>datetime0</name>
+		<header>Ngày tạo</header>
+		<header2>Date create</header2>
+		<width>120</width>
+		<mask>DateTime</mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>user_name0</name>
+		<header>Người tạo</header>
+		<header2>User create</header2>
+		<width>100</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>user_name2</name>
+		<header>Người sửa</header>
+		<header2>User edit</header2>
+		<width>100</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>datetime2</name>
+		<header>Ngày sửa</header>
+		<header2>Date edit</header2>
+		<width>150</width>
+		<mask>DateTime</mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>ma_dvcs</name>
+		<header>Mã ĐVCS</header>
+		<header2>Unit</header2>
+		<width>80</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+</Grid>

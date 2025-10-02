@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Grid>
+    <field>
+		<name>actions</name>
+		<width>150</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>True</primarykey>
+	</field>
+	<field>
+		<name>khoa_id</name>
+		<header></header>
+		<header2></header2>
+		<width>0</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>True</primarykey>
+	</field>
+	<field>
+		<name>ma_khoa</name>
+		<header>Mã khoa</header>
+		<header2>Department code</header2>
+		<width>100</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>ten_khoa</name>
+		<header>Tên khoa</header>
+		<header2>Department name</header2>
+		<width>300</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+		<name>ten_trangthai</name>
+		<header>Trạng thái</header>
+		<width>100</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+		<name>datetime0</name>
+		<header>Ngày tạo</header>
+		<header2>Date create</header2>
+		<width>120</width>
+		<mask>DateTime</mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>user_name0</name>
+		<header>Người tạo</header>
+		<header2>User create</header2>
+		<width>100</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>user_name2</name>
+		<header>Người sửa</header>
+		<header2>User edit</header2>
+		<width>100</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>datetime2</name>
+		<header>Ngày sửa</header>
+		<header2>Date edit</header2>
+		<width>120</width>
+		<mask>DateTime</mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+	<field>
+		<name>ma_dvcs</name>
+		<header>Mã ĐVCS</header>
+		<header2>Unit</header2>
+		<width>80</width>
+		<mask></mask>
+		<format></format>
+		<primarykey>False</primarykey>
+	</field>
+</Grid>

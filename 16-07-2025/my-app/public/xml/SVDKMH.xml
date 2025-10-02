@@ -1,0 +1,65 @@
+	<?xml version="1.0" encoding="utf-8"?>
+	<Grid>
+		<field>
+			<name>systotal</name>
+			<header></header>
+			<width>0</width>
+		</field>
+		<field>
+			<name>ngay_ct</name>
+			<header>Ngày chứng từ</header>
+			<width>100</width>
+			<mask>Date</mask>
+		</field>
+		<field>
+			<name>so_ct</name>
+			<header>Số chứng từ</header>
+			<width>100</width>
+		</field>
+		<field>
+			<name>ma_sinhvien</name>
+			<header>Mã sinh viên</header>
+			<width>100</width>
+		</field>
+		<field>
+			<name>ten_sinhvien</name>
+			<header>Tên sinh viên</header>
+			<width>250</width>
+		</field>
+		<field>
+			<name>ma_khoa</name>
+			<header>Mã khoa</header>
+			<width>100</width>
+		</field>
+		<field>
+			<name>ten_khoa</name>
+			<header>Tên khoa</header>
+			<width>250</width>
+		</field>
+		<field>
+			<name>nam_hoc</name>
+			<header>Năm học</header>
+			<width>100</width>
+		</field>
+		<field>
+			<name>hoc_ky</name>
+			<header>Học kỳ</header>
+			<width>100</width>
+		</field>
+		<field>
+			<name>t_tien_nt</name>
+			<header>Tổng tiền</header>
+			<width>130</width>
+			<mask>Numeric</mask>
+		</field>
+		<field>
+			<name>ma_ct</name>
+			<header>Mã ct</header>
+			<width>0</width>
+		</field>
+		<field>
+			<name>stt_rec</name>
+			<header></header>
+			<width>0</width>
+		</field>
+	</Grid>

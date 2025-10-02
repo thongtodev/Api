@@ -1,0 +1,37 @@
+<form title="Thêm mới danh mục khoa" showImport="true" showSave="true" showCancel="true">
+    <field>
+        <label>Mã khoa</label>
+        <name>ma_khoa</name>
+        <type>text</type>
+        <required>true</required>
+        <autoGenerate>true</autoGenerate>
+    </field>
+    <field>
+        <label>Tên khoa</label>
+        <name>ten_khoa</name>
+        <type>text</type>
+        <required>true</required>
+    </field>
+
+    <field>
+        <label>Tên khác</label>
+        <name>ten_khoa2</name>
+        <type>text</type>
+    </field>
+
+    <field>
+        <label>Trạng thái</label>
+        <name>status</name>
+        <type>select</type>
+        <options>
+            <option value="0">0 - Không sử dụng</option>
+            <option value="1">1 - Sử dụng</option>
+        </options>
+        <default>1</default>
+    </field>
+    <field>
+        <label></label>
+        <name>khoa_id</name>
+        <type>hidden</type>
+    </field>
+</form>

@@ -1,0 +1,89 @@
+<form>
+     <field>
+        <label></label>
+        <name>stt_rec</name>
+        <type>hidden</type>
+        <width>0</width>
+    </field>
+    <field>
+        <label></label>
+        <name>sinhvien_id</name>
+        <type>hidden</type>
+        <width>0</width>
+    </field>
+    <field>
+        <label></label>
+        <name>khoa_id</name>
+        <type>hidden</type>
+        <width>0</width>
+    </field>
+    <field>
+        <label>Ngày đăng kí</label>
+        <name>ngay_dangki</name>
+        <type>date</type>
+        <width>150</width>
+        <required>true</required>
+    </field>
+    <field>
+        <label>Mã sinh viên</label>
+        <name>ma_sinhvien</name>
+        <type>text</type>
+        <width>200</width>
+        <allowSuggest>true</allowSuggest>
+        <required>true</required>
+        <suggestUrl>/fields/SV?ma_sinhvien=</suggestUrl>
+        <suggestMapping>
+        ma_sinhvien:ma_sinhvien,
+        ten_sinhvien:ten_sinhvien,
+        sinhvien_id:sinhvien_id,
+        khoa_id:khoa_id,
+        ma_khoa:ma_khoa,
+        ten_khoa:ten_khoa,
+        </suggestMapping>
+        <suggestDisplayFields>ma_sinhvien,ten_sinhvien</suggestDisplayFields>
+    </field>
+    <field>
+        <label>Mã khoa</label>
+        <name>ma_khoa</name>
+        <type>text</type>
+        <width>200</width>
+        <allowSuggest>true</allowSuggest>
+        <required>true</required>
+        <suggestUrl>/fields/MH?ma_khoa=</suggestUrl>
+    </field>
+    <field>
+        <label>Năm học</label>
+        <name>nam_hoc</name>
+        <type>select</type>
+        <width>150</width>
+        <option value="2024">2024</option>
+        <option value="2025">2025</option>
+        <default>2025</default>
+    </field>
+    <field>
+        <label>Học kỳ</label>
+        <name>hoc_ky</name>
+        <type>select</type>
+        <width>150</width>
+        <option value="1">Học kỳ 1</option>
+        <option value="2">Học kỳ 2</option>
+        <option value="3">Học kỳ hè</option>
+        <default>1</default>
+    </field>
+     <field>
+        <label>Tổng số tín chỉ</label>
+        <name>t_so_tc</name>
+        <width>150</width>
+        <mask>Numeric</mask>
+		<format></format>
+		<default>0</default>
+    </field>
+     <field>
+        <label>Tổng tiền</label>
+        <name>t_tien_nt</name>
+        <width>150</width>
+        <mask>Numeric</mask>
+		<format></format>
+		<default>0</default>
+    </field>
+</form>

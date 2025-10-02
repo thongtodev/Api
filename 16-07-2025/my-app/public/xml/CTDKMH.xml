@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Grid>
+	<field>
+		<name>systotal</name>
+		<header></header>
+		<width>0</width>
+		<mask>Numeric</mask>
+	</field>
+	<field>
+		<name>stt</name>
+		<header>Stt</header>
+		<width>50</width>
+		<mask>Numeric</mask>
+		<format></format>
+	</field>
+	<field>
+		<name>ngay_ct</name>
+		<header>Ngày đăng ký</header>
+		<width>100</width>
+		<mask>Date</mask>
+	</field>
+	<field>
+		<name>so_ct</name>
+		<header>Số phiếu</header>
+		<width>100</width>
+		<mask></mask>
+	</field>
+	<field>
+		<name>ma_sinhvien</name>
+		<header>Mã sinh viên</header>
+		<header2>Item code</header2>
+		<width>100</width>
+		<mask></mask>
+	</field>
+	<field>
+		<name>ten_sinhvien</name>
+		<header>Tên sinh viên</header>
+		<header2>Item name</header2>
+		<width>250</width>
+		<mask></mask>
+	</field>
+	<field>
+		<name>ma_khoa</name>
+		<header>Mã khoa</header>
+		<width>100</width>
+		<mask></mask>
+	</field>
+	<field>
+		<name>ten_khoa</name>
+		<header>Tên khoa</header>
+		<width>250</width>
+		<mask></mask>
+	</field>
+	<field>
+		<name>ma_monhoc</name>
+		<header>Mã môn học</header>
+		<header2>Item code</header2>
+		<width>100</width>
+		<mask></mask>
+	</field>
+	<field>
+		<name>ten_monhoc</name>
+		<header>Tên môn học</header>
+		<header2>Item name</header2>
+		<width>250</width>
+		<mask></mask>
+	</field>
+	<field>
+		<name>nam_hoc</name>
+		<header>Năm học</header>
+		<width>100</width>
+		<mask>Numeric</mask>
+	</field>
+	<field>
+		<name>hoc_ky</name>
+		<header>Học kỳ</header>
+		<width>100</width>
+		<mask>Numeric</mask>
+	</field>
+	<field>
+		<name>so_tinchi</name>
+		<header>Số tín chỉ</header>
+		<width>100</width>
+		<mask>Numeric</mask>
+	</field>
+	<field>
+		<name>tt</name>
+		<header>Tổng tiền</header>
+		<width>130</width>
+		<mask>Numeric</mask>
+	</field>
+	<field>
+		<name>ma_ct</name>
+		<header>Mã ct</header>
+		<header2></header2>
+		<width>0</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+		<name>stt_rec</name>
+		<header></header>
+		<header2></header2>
+		<width>0</width>
+		<mask></mask>
+		<format></format>
+	</field>
+</Grid>

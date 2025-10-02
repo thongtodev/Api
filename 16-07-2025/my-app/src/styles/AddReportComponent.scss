@@ -1,0 +1,294 @@
+:root {
+    --ctrl-font: 12px;
+    /* cỡ chữ chung */
+}
+
+/* Container */
+.add-form-container {
+    background: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .08);
+    max-width: 1120px;
+    width: 100%;
+    max-height: 90vh;
+    overflow: auto;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: var(--ctrl-font);
+    color: #333;
+}
+
+/* Header */
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px
+}
+
+.form-header h2 {
+    margin: 0;
+    font-size: 13px;
+    color: #222
+}
+
+.form-header button {
+    background: none;
+    border: 0;
+    font-size: 14px;
+    cursor: pointer;
+    color: #999;
+    line-height: 1
+}
+
+/* ===== 2 cột: Main & Voucher ===== */
+.add-form-body.with-side-by-side {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 8px;
+    align-items: start;
+    margin-bottom: 6px
+}
+
+.add-form-body.with-side-by-side .main-form,
+.add-form-body.with-side-by-side .side-form {
+    border-bottom: 1px solid #e7e7e7;
+    border-radius: 6px;
+    padding: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 8px;
+    background: #fff
+}
+
+.add-form-body.with-side-by-side .side-form {
+    background: #fafafa
+}
+
+@media(max-width:920px) {
+    .add-form-body.with-side-by-side {
+        grid-template-columns: 1fr
+    }
+}
+
+/* Field wrapper */
+.field-wrap {
+    flex: 0 0 auto;
+    max-width: 100%
+}
+
+/* ===== Form item ===== */
+.form-row {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%
+}
+
+.form-row label {
+    margin-bottom: 2px;
+    font-weight: 600;
+    color: #444;
+    font-size: 11px;
+    text-align: left
+}
+
+/* Input, select, compact-input chỉ còn border-bottom */
+.form-row input,
+.form-row select,
+.form-row .compact-input,
+.detail-table input,
+.detail-table .compact-input,
+.detail-table select {
+    padding: 3px 8px;
+    height: var(--ctrl-h);
+    border: none;
+    border-bottom: 1px solid #cfcfcf;
+    border-radius: 0;
+    background: transparent;
+    font-size: var(--ctrl-font);
+    line-height: calc(var(--ctrl-h) - 6px);
+    transition: border-color .15s;
+    box-sizing: border-box;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row .compact-input:focus,
+.detail-table input:focus,
+.detail-table .compact-input:focus,
+.detail-table select:focus {
+    border-bottom-color: #2f89ff;
+    outline: none;
+    box-shadow: none;
+}
+
+.form-row input[readonly],
+.form-row select[readonly],
+.form-row .compact-input[readonly],
+.form-row input:disabled,
+.form-row select:disabled,
+.form-row .compact-input:disabled,
+.detail-table input[readonly],
+.detail-table .compact-input[readonly],
+.detail-table select[readonly],
+.detail-table input:disabled,
+.detail-table .compact-input:disabled,
+.detail-table select:disabled {
+    background: transparent;
+    color: #888;
+    border-bottom-style: dashed;
+    cursor: not-allowed;
+}
+
+/* Date input */
+.form-row input[type="date"] {
+    height: var(--ctrl-h);
+    line-height: var(--ctrl-h)
+}
+
+.form-row input[type="date"]::-webkit-datetime-edit,
+.form-row input[type="date"]::-webkit-date-and-time-value {
+    height: calc(var(--ctrl-h) - 6px);
+    line-height: calc(var(--ctrl-h) - 6px)
+}
+
+.form-row input[type="date"]::-webkit-calendar-picker-indicator {
+    margin-top: 0
+}
+
+/* ===== Detail ===== */
+.detail-controls {
+    display: flex;
+    gap: 4px;
+    margin: 4px 0
+}
+
+.detail-controls .add-detail-btn {
+    background: #007bff;
+    color: #fff;
+    padding: 3px 6px;
+    font-size: 11px;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer
+}
+
+.detail-controls .add-detail-btn:hover {
+    background: #0a67ce
+}
+
+.detail-title {
+    display: inline-block;
+    margin: 4px 0 4px;
+    color: #d40000;
+    font-weight: 700;
+    font-size: 12px
+}
+
+.detail-table-wrapper {
+    border: 1px solid #e7e7e7;
+    border-radius: 6px;
+    background: #fff;
+    padding: 6px;
+    overflow-x: auto;
+    min-height: 180px
+}
+
+.detail-table {
+    width: 100%;
+    min-width: max-content;
+    border-collapse: collapse;
+    font-size: 11px
+}
+
+.detail-table thead th {
+    background: #eef6ff;
+    border: 1px solid #dfe6ee;
+    padding: 6px 8px;
+    font-weight: 700;
+    text-align: left;
+    white-space: nowrap
+}
+
+/* Bỏ viền ô chứa input */
+.detail-table tbody td {
+    border: none;
+    padding: 2px 4px;
+    vertical-align: middle;
+    white-space: nowrap
+}
+
+.detail-table tr:nth-child(even) {
+    background: #fafafa
+}
+
+.detail-table .text-right {
+    text-align: right
+}
+
+/* ===== Footer ===== */
+.add-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+    margin-top: 8px
+}
+
+.add-form-actions button {
+    height: 32px;
+    line-height: 32px;
+    padding: 0 10px;
+    font-size: 12px;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600
+}
+
+.add-form-actions .save-btn {
+    background: #28a745;
+    color: #fff
+}
+
+.add-form-actions .cancel-btn {
+    background: #dc3545;
+    color: #fff
+}
+
+/* ===== Suggestion ===== */
+.suggestion-list {
+    position: absolute;
+    top: calc(100% + 2px);
+    left: 0;
+    width: 100%;
+    background: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 4px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .08);
+    z-index: 10000;
+    list-style: none;
+    margin: 0;
+    padding: 1px 0;
+    max-height: 140px;
+    overflow-y: auto;
+    font-size: 11px
+}
+
+.suggestion-list li {
+    padding: 4px 6px;
+    cursor: pointer
+}
+
+.suggestion-list li:hover {
+    background: #f3f6fb
+}
+
+/* Required */
+.required-error {
+    border-bottom-color: #e03131 !important;
+    background: transparent !important
+}

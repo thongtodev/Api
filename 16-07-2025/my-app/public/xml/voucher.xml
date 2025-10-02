@@ -1,0 +1,57 @@
+<form>
+    <field>
+        <label>Ngày hạch toán</label>
+        <name>ngay_ct</name>
+        <type>date</type>
+        <width>150</width>
+        <required>true</required>
+    </field>
+    <field>
+        <label></label>
+        <name>qs_id</name>
+        <width>0</width>
+        <type>text</type>
+    </field>
+    <field>
+        <label>Mã quyển sổ</label>
+        <name>ma_qs</name>
+        <type>text</type>
+        <width>120</width>
+        <allowSuggest>true</allowSuggest>
+    </field>
+
+    <field>
+        <label>Số seri</label>
+        <name>so_seri</name>
+        <type>text</type>
+        <width>120</width>
+    </field>
+    <field>
+        <label>Số chứng từ</label>
+        <name>so_ct</name>
+        <type>text</type>
+        <width>120</width>
+    </field>
+    <field>
+        <label>Mã ngoại tệ</label>
+        <name>ma_nt</name>
+        <type>text</type>
+        <width>120</width>
+        <allowSuggest>true</allowSuggest>
+    </field>
+    <field>
+        <label>Tỷ giá</label>
+        <name>ty_gia</name>
+        <type>number</type>
+        <width>120</width>
+        <required>true</required>
+    </field>
+    <field>
+        <label>Trạng thái</label>
+        <name>status</name>
+        <type>select</type>
+        <width>120</width>
+        <option value="2">Ghi sổ cái</option>
+        <option value="0">Lập chứng từ</option>
+    </field>
+</form>

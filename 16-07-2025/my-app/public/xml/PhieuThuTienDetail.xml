@@ -1,0 +1,48 @@
+<Grid>
+    <field>
+        <label></label>
+        <name>stt_rec</name>
+        <type>hidden</type>
+    </field>
+	<field>
+		<name>stt_dong</name>
+		<label>Stt</label>
+		<width>50</width>
+		<mask></mask>
+		<format></format>
+	</field>
+	<field>
+        <label>Năm học</label>
+        <name>nam_hoc</name>
+        <type>select</type>
+		<width>100</width>
+        <default>2025</default>
+		<required>true</required>
+    </field>
+    <field>
+        <label>Học kỳ</label>
+        <name>hoc_ky</name>
+        <default>1</default>
+		<width>100</width>
+		<required>true</required>
+    </field>
+    <field>
+		<name>tt_thu_nt</name>
+		<label>Thành tiền</label>
+		<width>150</width>
+		<mask>Numeric</mask>
+		<format></format>
+		<default>0</default>
+		<onchange>updateMainTotals(t_tien_thu_nt)</onchange>
+		<required>true</required>
+	</field>
+    <field>
+		<name>tt_thu</name>
+		<label>Thành tiền [ma_nt0]</label>
+		<width>0</width>
+		<mask>Numeric</mask>
+		<format></format>
+		<default>0</default>
+		<onchange>updateMainTotals(t_tien_thu)</onchange>
+	</field>
+</Grid>

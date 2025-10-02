@@ -1,0 +1,65 @@
+/* Always fix the topnav at the top */
+.topnav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: grey;
+    overflow: hidden;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topnav .left a {
+    float: left;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    margin-right: 12px;
+}
+
+.topnav .left a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+.topnav .left a.active {
+    background-color: #04AA6D;
+    color: white;
+}
+
+.topnav .right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Nút logout dạng icon tròn */
+.logout-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background: transparent;
+    color: #f2f2f2;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.logout-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ff4d4f;
+    /* đỏ cảnh báo */
+    transform: rotate(-15deg);
+}
+
+.logout-btn svg {
+    font-size: 20px;
+}
